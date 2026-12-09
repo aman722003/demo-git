@@ -2,4 +2,4 @@ console.log("hi")
 
 alert("hi")
 
-console("chl nikl")
+console.log("abe tu nikl")
